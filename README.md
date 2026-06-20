@@ -2,14 +2,6 @@
 
 A practical Python learning repository containing topic-wise examples, exercises, and test cases to help beginners and intermediate learners understand Python fundamentals through hands-on practice.
 
-## Author
-
-**Mohamed Rasik R**
-
-LinkedIn: [Mohamed Rasik R](https://www.linkedin.com/in/mohamedrasikr/)
-
----
-
 ## Overview
 
 This repository is designed to help learners understand Python through practical examples and exercises. Each topic contains code samples, explanations, and assertions that make learning interactive and easy to follow.
@@ -154,6 +146,13 @@ After completing this repository, learners will be able to:
 * Read and write files using Python.
 * Utilize Python's standard libraries.
 * Build a strong foundation for Automation, Data Science, AI, Machine Learning, and Agentic AI development.
+
+---
+## Author
+
+**Mohamed Rasik R**
+
+LinkedIn: [Mohamed Rasik A](https://www.linkedin.com/in/mohamedrasikr/)
 
 ---
 
